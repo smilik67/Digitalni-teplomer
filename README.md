@@ -16,3 +16,4 @@ Po dokončení návrhu zapojení jsem přistoupil k sestavení prvního prototyp
 Cílem této fáze bylo ověřit správnost navrženého zapojení a zjistit, zda spolu jednotlivé komponenty správně komunikují. Po sestavení prototypu jsem provedl základní kontrolu zapojení a první měření, při kterých jsem se zaměřil především na správnou funkci senzoru a zobrazování naměřených hodnot na OLED displeji.
 
 Prototyp slouží jako první praktická verze zařízení, na které mohu odhalit případné chyby a provést potřebné úpravy před dokončením finální desky plošných spojů.
+<img width="2692" height="2813" alt="1000118287" src="https://github.com/user-attachments/assets/975a4dff-a707-4382-8434-ee0fadb99b41" />
